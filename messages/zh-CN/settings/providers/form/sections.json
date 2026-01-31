@@ -253,7 +253,7 @@
     "streamingIdle": {
       "label": "流式静默期超时（秒）",
       "placeholder": "0",
-      "desc": "流式请求静默期超时，范围 60-600 秒，填 0 禁用（默认不限制）",
+      "desc": "流式请求静默期超时，范围 15-600 秒，填 0 禁用（默认不限制）",
       "core": "true"
     },
     "nonStreamingTotal": {

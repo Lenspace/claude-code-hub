@@ -496,7 +496,7 @@ export const CreateProviderSchema = z.object({
       z.coerce
         .number()
         .int("流式静默期超时必须是整数")
-        .min(PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MIN, "流式静默期超时不能少于60秒")
+        .min(PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MIN, "流式静默期超时不能少于15秒")
         .max(PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MAX, "流式静默期超时不能超过600秒"),
     ])
     .optional(),
@@ -670,7 +670,7 @@ export const UpdateProviderSchema = z
         z.coerce
           .number()
           .int("流式静默期超时必须是整数")
-          .min(PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MIN, "流式静默期超时不能少于60秒")
+          .min(PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MIN, "流式静默期超时不能少于15秒")
           .max(
             PROVIDER_TIMEOUT_LIMITS.STREAMING_IDLE_TIMEOUT_MS.MAX,
             "流式静默期超时不能超过600秒"

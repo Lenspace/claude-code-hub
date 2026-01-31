@@ -38,10 +38,10 @@ export const PROVIDER_TIMEOUT_LIMITS = {
   // 流式请求首字节超时：1-180 秒（1000-180000 毫秒）
   // 核心：解决流式请求重试缓慢问题
   FIRST_BYTE_TIMEOUT_STREAMING_MS: { MIN: 1000, MAX: 180000 },
-  // 流式请求静默期超时：60-600 秒（60000-600000 毫秒）
+  // 流式请求静默期超时：15-600 秒（15000-600000 毫秒）
   // 核心：解决流式中途卡住问题
-  // 注意：配置非 0 值时，最小必须为 60 秒
-  STREAMING_IDLE_TIMEOUT_MS: { MIN: 60000, MAX: 600000 },
+  // 注意：配置非 0 值时，最小必须为 15 秒
+  STREAMING_IDLE_TIMEOUT_MS: { MIN: 15000, MAX: 600000 },
   // 非流式请求总超时：60-1800 秒（60000-1800000 毫秒）
   // 核心：防止长请求无限挂起
   REQUEST_TIMEOUT_NON_STREAMING_MS: { MIN: 60000, MAX: 1800000 },

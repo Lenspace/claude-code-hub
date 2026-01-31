@@ -324,7 +324,7 @@
     },
     "streamingIdle": {
       "core": "true",
-      "desc": "Streaming request idle timeout, range 60-600 seconds, enter 0 to disable (default: no limit)",
+      "desc": "Streaming request idle timeout, range 15-600 seconds, enter 0 to disable (default: no limit)",
       "label": "Streaming Idle Timeout (seconds)",
       "placeholder": "0"
     },

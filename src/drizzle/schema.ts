@@ -246,7 +246,7 @@ export const providers = pgTable('providers', {
   //   解决流式请求重试缓慢问题
   // - streamingIdleTimeoutMs: 流式请求静默期超时（默认 0 = 不限制）⭐ 核心
   //   解决流式中途卡住问题
-  //   注意：配置非 0 值时，最小必须为 60 秒
+  //   注意：配置非 0 值时，最小必须为 15 秒
   // - requestTimeoutNonStreamingMs: 非流式请求总超时（默认 0 = 不限制）⭐ 核心
   //   防止长请求无限挂起
   firstByteTimeoutStreamingMs: integer('first_byte_timeout_streaming_ms').notNull().default(0),
